@@ -1,0 +1,6 @@
+So i have created 3 models with SMOTE and threshold tuninng to detect fraud transactions so let's talk about them one by one:
+1--Logistic Regression - in this model i get highest recall means it catches almost all frauds but also raises many false alarms so its not easy to manually review them ine by one.
+2--Random Forest Classification - in this model i slighly low recall than Logistic Regression but a high precision means it raises few false alarms whihc can be reviewed
+3--XGboost - in this model i get slightly high recall than Random Forest Classification but lower precison than Random Forest Classification but higher than Logistic Regression
+
+Result: Random Forest Classification is the best model to fit to detect fraud transactions...
